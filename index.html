@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Manga Intro</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="header__inner">
+      <a class="brand" href="#" aria-label="Home">
+        <img src="img/LOGO.svg" alt="Logo" class="brand__logo">
+      </a>
+
+      <nav class="nav" aria-label="Primary">
+        <a class="pill" href="#about">ABOUT</a>
+        <a class="pill" href="#category">CATAGORY</a>
+        <a class="pill" href="#shop">SHOP</a>
+        <a class="pill" href="#contact">CONTACT</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO (single image + overlay interactive buttons) -->
+    <section class="hero" aria-label="Hero">
+      <div class="hero__frame">
+        <img class="hero__img" src="img/hero.jpg" alt="Hero collage">
+
+        <!-- Overlay: interactive buttons (same style as header pills) -->
+        <a class="pill hero__btn hero__btn--read" href="#read" role="button" aria-label="Read">READ</a>
+        <a class="pill hero__btn hero__btn--sub" href="#subscribe" role="button" aria-label="Subscribe">SUBSCRIBE</a>
+      </div>
+    </section>
+
+    <!-- CARDS (single image) -->
+    <section class="cards" aria-label="Cards">
+      <div class="cards__frame">
+        <img class="cards__img" src="img/cards.jpg" alt="Works collage">
+      </div>
+    </section>
+  </main>
+</body>
+</html>
